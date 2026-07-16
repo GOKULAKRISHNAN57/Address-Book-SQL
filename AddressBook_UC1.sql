@@ -1,0 +1,5 @@
+CREATE DATABASE AddressBookDB;
+
+USE AddressBookDB;
+
+SHOW DATABASES;
